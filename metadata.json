@@ -1,0 +1,5 @@
+{
+  "name": "KI Bild-Generator",
+  "description": "Eine App auf Deutsch, um Bilder mit KI zu erstellen. Der Benutzer kann aus verschiedenen Optionen wählen, um einen detaillierten Prompt zu erstellen und ein Bild zu generieren.",
+  "requestFramePermissions": []
+}
